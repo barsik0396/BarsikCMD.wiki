@@ -1,1 +1,1 @@
-(c) Barsik0396.
+:copyright:  2026, barsik0396.
